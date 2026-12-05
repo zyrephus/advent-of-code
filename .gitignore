@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# IDE settings
+.vscode/
+
+# Compiled C/C++ files
+*.o
+*.out
+*.exe
+*.obj
+
+# Build directories
+build/
+
+# Extensionless executables
+perilous_pier
